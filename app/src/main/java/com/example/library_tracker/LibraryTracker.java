@@ -12,11 +12,8 @@ public class LibraryTracker {
     private static final String FILE_NAME = "books.json";
 
     public static void print_banner() {
-        System.out.println("========================================");
-HEAD
         System.out.println("===   University Library Manager   ===");
         System.out.println("===   Library Tracker System v2.0    ===");
- main
         System.out.println("========================================");
     }
 
