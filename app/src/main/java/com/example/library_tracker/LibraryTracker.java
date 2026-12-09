@@ -18,6 +18,10 @@ public class LibraryTracker {
     }
 
     public static void addBook(String id, String title, String author) {
+        if (title == null || title.trim().length() == 0) {
+            System.out.println("Error: Book title cannot be empty.");
+            return;
+        }
         try (FileWriter fw = new FileWriter(FILE_NAME, true);
              BufferedWriter bw = new BufferedWriter(fw)) {
             String jsonEntry = String.format("{\"id\": \"%s\", \"title\": \"%s\", \"author\": \"%s\"}", id, title, author);
