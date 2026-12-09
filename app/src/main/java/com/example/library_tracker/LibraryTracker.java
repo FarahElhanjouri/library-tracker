@@ -13,7 +13,7 @@ public class LibraryTracker {
 
     public static void print_banner() {
         System.out.println("========================================");
-        System.out.println("===   Library Tracker System v1.0    ===");
+        System.out.println("===   University Library Manager   ===");
         System.out.println("========================================");
     }
 
