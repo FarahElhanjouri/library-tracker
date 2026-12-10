@@ -116,6 +116,22 @@ public class LibraryTracker {
             System.out.println("Error updating file: " + e.getMessage());
         }
     }
+    public static void countBooks() {
+     File file = new File(FILE_NAME);
+     if (!file.exists()) {
+         System.out.println("Total books: 0");
+         return;
+     }
+     int count = 0;
+     try (BufferedReader br = new BufferedReader(new FileReader(file))) {
+         while (br.readLine() != null) {
+             count++;
+         }
+         System.out.println("Total books in library: " + count);
+     } catch (IOException e) {
+         System.out.println("Error counting books: " + e.getMessage());
+     }
+ }
 
     public static void main(String[] args) {
         print_banner();
